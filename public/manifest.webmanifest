@@ -1,0 +1,11 @@
+{
+  "name": "AccessWay BKK",
+  "short_name": "AccessWay",
+  "description": "Accessible mobility for everyone in Bangkok",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#061917",
+  "theme_color": "#00a68f",
+  "icons": []
+}
